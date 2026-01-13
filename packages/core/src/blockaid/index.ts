@@ -45,7 +45,7 @@ export class BlockaidScreener {
       const Blockaid = await import('@blockaid/client');
       this.client = new Blockaid.default({
         apiKey: this.config.apiKey,
-        environment: 'client',
+        environment: this.config.environment || 'client',
       }) as unknown as BlockaidClient;
     }
     return this.client;

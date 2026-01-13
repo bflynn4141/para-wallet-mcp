@@ -113,8 +113,8 @@ export class TransactionBuilder {
       ([, config]) => config.chainId === tx.chainId
     );
     const chainInfo = chainEntry
-      ? { name: chainEntry[0], ...chainEntry[1] }
-      : { name: 'Unknown', nativeCurrency: 'ETH' };
+      ? { chainKey: chainEntry[0], ...chainEntry[1] }
+      : { chainKey: 'unknown', name: 'Unknown', chainId: 0, nativeCurrency: 'ETH' };
 
     let action = 'Contract interaction';
     let amount: string | undefined;

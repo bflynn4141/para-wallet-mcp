@@ -61,6 +61,7 @@ export interface ParaConfig {
 
 export interface BlockaidConfig {
   apiKey: string;
+  environment?: 'client' | 'production';
 }
 
 export interface OnePasswordConfig {

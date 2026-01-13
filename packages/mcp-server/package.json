@@ -26,9 +26,10 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.25.2",
     "@para-wallet-mcp/core": "workspace:*",
-    "zod": "^3.22.0"
+    "zod": "^3.22.0",
+    "dotenv": "^16.3.0"
   },
   "devDependencies": {
     "tsup": "^8.0.1",
