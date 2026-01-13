@@ -1,0 +1,37 @@
+{
+  "name": "para-wallet-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Para MCP Server + CLI - Non-custodial wallets for AI agents with human-in-the-loop approval",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bflynn4141/para-wallet-mcp.git"
+  },
+  "author": "Brian Flynn",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r --parallel dev",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "tsup": "^8.0.1",
+    "vitest": "^1.2.0",
+    "prettier": "^3.2.4",
+    "eslint": "^8.56.0",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.14.0"
+}
